@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<resources>
+    <string name="search_placeholder">Search...</string>
+    <string name="search_results">Search Results</string>
+    <string name="favourites">Favourites</string>
+    <string name="no_search_results">Oops, there aren't any books for your search query.</string>
+    <string name="no_favourite_books">You haven't saved any favourite books yet.</string>
+    <string name="book_cover">Book Cover</string>
+    <string name="rating">Rating</string>
+    <string name="pages">Pages</string>
+    <string name="languages">Languages</string>
+    <string name="synopsis">Synopsis</string>
+    <string name="go_back">Go Back</string>
+    <string name="mark_as_favourite">Mark as favourite</string>
+    <string name="remove_from_favourites">Remove from favourites</string>
+    <string name="description_unavailable">Description not available.</string>
+    <string name="error_disk_full">Oops, it seems like your disk is full.</string>
+    <string name="error_unknown_error">Oops, something went wrong.</string>
+    <string name="error_request_timeout">Oops, the server is taking too long to respond.</string>
+    <string name="error_no_internet">Oops, it seems like you don't have internet connection.</string>
+    <string name="error_too_many_requests">Your quota seems to be exceeded</string>
+    <string name="error_serialization">Couldn't parse data.</string>
+</resources>
